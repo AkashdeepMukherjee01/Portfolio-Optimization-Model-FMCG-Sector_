@@ -45,7 +45,15 @@ To build a data-driven portfolio optimization model that:
 
 ---
 
-### 4. Efficient Frontier
+### 4. Key Results
+
+Maximum Sharpe Ratio portfolio achieves a Sharpe of 1.01 vs 0.38 for equal-weight benchmark — a 162% improvement in risk-adjusted returns
+Annualised return of 22.8% at 15.7% volatility
+Minimum variance portfolio reduces volatility to 12.7% while sustaining 14.97% annualised return
+
+---
+
+### 5. Efficient Frontier
 
 - Generation of multiple portfolios  
 - Plotting risk vs return combinations  
@@ -55,7 +63,7 @@ To build a data-driven portfolio optimization model that:
 
 ---
 
-### 5. Constraints Applied
+### 6. Constraints Applied
 
 - Full investment constraint (weights sum to 1)  
 - No short-selling (if applied)  
@@ -95,7 +103,6 @@ To build a data-driven portfolio optimization model that:
 
 ## Future Improvements
 
-- Sharpe Ratio optimization already implemented — Maximum Sharpe portfolio achieves a Sharpe of 1.01 vs 0.38 for equal-weight benchmark.  
 - Include risk-free rate and Capital Market Line (CML)  
 - Extend to multi-sector portfolio  
 - Automate data using APIs (Python / Excel Power Query)  
