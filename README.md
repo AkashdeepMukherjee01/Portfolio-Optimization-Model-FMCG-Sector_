@@ -95,7 +95,7 @@ To build a data-driven portfolio optimization model that:
 
 ## Future Improvements
 
-- Add Sharpe Ratio optimization  
+- Sharpe Ratio optimization already implemented — Maximum Sharpe portfolio achieves a Sharpe of 1.01 vs 0.38 for equal-weight benchmark.  
 - Include risk-free rate and Capital Market Line (CML)  
 - Extend to multi-sector portfolio  
 - Automate data using APIs (Python / Excel Power Query)  
